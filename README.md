@@ -62,9 +62,9 @@ Facultad de Matemáticas
 Universidad Autónoma de Yucatán
 Facultad de Matemáticas
 ## Diplomados
-**Competencias Docentes a Nivel Medio Superior**|Noviembre 2015
-**Gestión Administrativa y Financiera en las IES** (Instituciones de Educación Superior)|Septiembre 2024
-**Ciencia de Datos**|2026 - Actualidad
+> **Competencias Docentes a Nivel Medio Superior**|Noviembre 2015
+> **Gestión Administrativa y Financiera en las IES** (Instituciones de Educación Superior)|Septiembre 2024
+> **Ciencia de Datos**|2026 - Actualidad
 
 
 
