@@ -65,7 +65,7 @@ Facultad de Matemáticas
 #### **Competencias Docentes a Nivel Medio Superior**|Noviembre 2015
 #### **Gestión Administrativa y Financiera en las IES** (Instituciones de Educación Superior)|Septiembre 2024
 #### **Ciencia de Datos**|2026 - Actualidad
-  «Mi portafolio de ciencia de datos: portafolio-ciencia-datos»
+  Mi portafolio de ciencia de datos: [portafolio-ciencia-datos](https://github.com/YennyBonilla/portafolio-ciencia-datos)
 
 
 
