@@ -3,12 +3,15 @@
 # Perfil
 Especialista en Planeación Estratégica y Gestión de Proyectos de Alto Impacto. Más de 6 años liderando la coordinación de programas de alcance nacional y 9 años en el sector educativo. Expertise en transformar datos complejos en decisiones operativas claras, optimización de procesos, gestión de presupuestos multi-millonarios y liderazgo de equipos multidisciplinarios de alto rendimiento. Combinación única de análisis cuantitativo (Maestría en Economía y Especialidad en Estadística) y gestión institucional orientada a resultados.
 
-# Competencias CLave
+# Competencias Clave
 •	Gestión de Proyectos & PMO: Planeación Estratégica, Asignación de Recursos, Control Operativo. 
 •	Análisis de Datos & BI: Toma de Decisiones Basada en Evidencia, Métricas de Desempeño (KPIs), R, Stata, Statgraphics. 
 •	Liderazgo & Personas: Gestión de Equipos de Alto Rendimiento (hasta 20 personas), Optimización del Clima Laboral. 
 •	Relaciones Institucionales & Stakeholders: Gestión de Acuerdos Interinstitucionales, Comunicación Estratégica, Negociación. 
 •	Gobernanza & Cumplimiento: Auditorías de Procesos, Documentación Estratégica, Mejora Continua. 
+
+# Áreas de interés
+Analista de datos, Desarrollador de BI y Científico de datos.
 
 # Publicaciones
 ### Informe de la Encuesta Nacional COVID-19: La Comunidad Estudiantil ante la Emergencia Sanitaria. ISBN: 978-607-451-178-9. 
@@ -65,6 +68,7 @@ Facultad de Matemáticas
 > **Competencias Docentes a Nivel Medio Superior**|Noviembre 2015
 > **Gestión Administrativa y Financiera en las IES** (Instituciones de Educación Superior)|Septiembre 2024
 > **Ciencia de Datos**|2026 - Actualidad
+  «Mi portafolio de ciencia de datos: portafolio-ciencia-datos»
 
 
 
