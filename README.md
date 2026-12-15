@@ -51,23 +51,20 @@ Analista de datos, Desarrollador de BI y Científico de datos.
 # Formación
 ## Maestría en Economía
 ### 2018 – 2020. Zapopan, Jal.
-Universidad de Guadalajara
+#### Universidad de Guadalajara
 Centro Universitario de Ciencias Económico-Administrativas
-Evaluación social y proyectos
-Evaluación de políticas sociales
-Microeconomía del desarrollo
 ## Licenciatura en Enseñanza de las Matemáticas
 ### 2006 – 2011. Mérida, Yuc.
-Universidad Autónoma de Yucatán
+#### Universidad Autónoma de Yucatán
 Facultad de Matemáticas
 ## Especialización en Estadística
 ### 2017 – 2018. Mérida, Yuc.
-Universidad Autónoma de Yucatán
+#### Universidad Autónoma de Yucatán
 Facultad de Matemáticas
 ## Diplomados
-> **Competencias Docentes a Nivel Medio Superior**|Noviembre 2015
-> **Gestión Administrativa y Financiera en las IES** (Instituciones de Educación Superior)|Septiembre 2024
-> **Ciencia de Datos**|2026 - Actualidad
+#### **Competencias Docentes a Nivel Medio Superior**|Noviembre 2015
+#### **Gestión Administrativa y Financiera en las IES** (Instituciones de Educación Superior)|Septiembre 2024
+#### **Ciencia de Datos**|2026 - Actualidad
   «Mi portafolio de ciencia de datos: portafolio-ciencia-datos»
 
 
